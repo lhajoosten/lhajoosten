@@ -1,64 +1,54 @@
-# Hi, I'm Luc Joosten
+# Luc Joosten
 
-**Full-stack Software Engineer** learning toward **AI Engineer** and **DevOps / Cloud Engineer**, focused on building **AI-powered applications**.
+**Software Engineer | AI Engineering & Full-Stack Development**
 
-I build intelligent systems that bridge traditional software engineering with modern AI/ML workflows.
+I'm a software engineer based in the Netherlands, building AI-powered applications with a focus on reliability, maintainability, and thoughtful software architecture.
 
-Graduated in 2025 with a Bachelor of Science in Information Technology.
+Professionally, I work on **CynthAI at Crowe Netherlands**, developing AI-driven solutions for the accountancy and financial services domain. My work spans backend engineering, frontend development, LLM integrations, and cloud infrastructure.
 
-Passionate about raising the bar for how software is engineered — especially when AI is involved.
+I enjoy solving complex engineering problems, improving developer experience, and turning emerging technologies into practical, production-ready software.
 
----
+## Engineering Focus
 
-## Tech Stack
+- **AI Engineering** — LLM integration, agentic workflows, RAG, tool calling, and structured AI applications.
+- **Backend Development** — Python, FastAPI, asynchronous processing, API design, and PostgreSQL.
+- **Frontend Development** — React, TypeScript, modern UI architecture, and data-intensive applications.
+- **Software Architecture** — Domain-Driven Design, Clean Architecture, modularity, and maintainable systems.
+- **Cloud & DevOps** — Microsoft Azure, Docker, CI/CD, infrastructure automation, and observability.
 
-### Current Focus
-
-| Area | Technologies |
-|------|--------------|
-| Backend | Python, FastAPI, async/await, Pydantic |
-| AI/ML | LangChain, LangGraph, Model Context Protocol (MCP), Anthropic Claude |
-| Frontend | React 19, TypeScript, TanStack (Query, Router, Form, Table) |
-| Data | PostgreSQL + pgvector, vector databases, RAG implementations |
-| DevOps | Docker, GitHub Actions, Azure (Container Apps, Bicep) |
-| Tooling | Oxlint & Oxfmt, Hey-API, Tailwind CSS |
-| IDE | VS Code, Zed, JetBrains |
-
-### Background
+## Technology Stack
 
 | Area | Technologies |
-|------|--------------|
-| .NET | C#, .NET Core, EF Core, Clean Architecture, CQRS |
-| Frontend | Angular, RxJS |
-| Architecture | DDD, event-driven systems |
-| Data | Microsoft SQL Server, data warehousing, big data |
-| DevOps | GitHub/GitLab, Azure, CI/CD |
+|---|---|
+| Languages | Python, TypeScript, SQL |
+| Backend | FastAPI, SQLAlchemy, Pydantic |
+| Frontend | React, Vite, TanStack Query, Tailwind CSS |
+| AI | OpenAI, Azure AI, LangChain, LangGraph, MCP |
+| Data | PostgreSQL, pgvector |
+| Cloud & Infrastructure | Azure, Docker, Kubernetes, Terraform |
+| Engineering Tooling | Git, Ruff, Ty, Vitest, Playwright |
 
----
+Previously worked with **C#, .NET, Angular, and Microsoft SQL Server**.
 
-## Learning Path 2026
+## Projects
 
-Direction: **AI Engineer** + **DevOps / Cloud Engineer**
+### [ReviewBot](https://github.com/lhajoosten/reviewbot)
+An AI-powered code review tool designed around actionable findings, automated review workflows, and developer experience.
 
-**Completed**
-- AZ-900 — Azure Fundamentals
-- AI-900 — Azure AI Fundamentals
+### [Azure AI Workbench](https://github.com/lhajoosten/azure-ai-workbench)
+A hands-on learning environment for exploring Azure AI services, production-oriented AI development, and cloud architecture.
 
-**In progress / next**
-- AI-102 — Azure AI Engineer Associate
-- AZ-104 — Azure Administrator Associate
-- CKAD — Kubernetes
+### [Release Log](https://github.com/lhajoosten/release-log)
+An open-source project focused on improving software delivery and developer workflows.
 
-**Focus areas:** production AI systems, agent orchestration, MCP integration, cloud-native deployments on Kubernetes
+*Some of my other projects and experiments are maintained in private repositories.*
 
----
+## Engineering Interests
+
+I'm particularly interested in the intersection of **AI engineering and traditional software engineering**: building systems that combine the flexibility of language models with the predictability, testability, and reliability expected from production software.
+
+Beyond AI, I enjoy exploring software architecture, distributed systems, developer tooling, and cloud-native engineering.
 
 ## Connect
 
-- Website: [lucjoosten.nl](https://personal-website-rho-blush-95.vercel.app/)
-- LinkedIn: [lhajoosten](https://linkedin.com/in/lhajoosten)
-- GitHub: [lhajoosten](https://github.com/lhajoosten)
-
----
-
-*Bringing software engineering excellence to AI-powered systems*
+[Website](https://personal-website-rho-blush-95.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lhajoosten/)
