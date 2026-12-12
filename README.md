@@ -32,16 +32,23 @@ Previously worked with **C#, .NET, Angular, and Microsoft SQL Server**.
 
 ## Projects
 
-### [ReviewBot](https://github.com/lhajoosten/reviewbot)
-An AI-powered code review tool designed around actionable findings, automated review workflows, and developer experience.
+### [Stream I/O](https://github.com/lhajoosten/stream-io)
+A self-hosted game streaming platform for Windows, currently in development with browser and native connection prototypes.
 
-### [Azure AI Workbench](https://github.com/lhajoosten/azure-ai-workbench)
-A hands-on learning environment for exploring Azure AI services, production-oriented AI development, and cloud architecture.
+### [lint-gate](https://github.com/lhajoosten/lint-gate)
+A CLI and GitHub Action for checking code complexity and other source quality rules.
 
-### [Release Log](https://github.com/lhajoosten/release-log)
-An open-source project focused on improving software delivery and developer workflows.
+### [trailwork](https://github.com/lhajoosten/trailwork)
+Open-source engineering automation connecting runtime evidence to investigations, work items, and pull requests.
 
-*Some of my other projects and experiments are maintained in private repositories.*
+### [Upkeep Bot](https://github.com/lhajoosten/upkeep-bot)
+A dependency maintenance tool that inventories Python and npm dependencies, plans updates, and can prepare draft pull requests.
+
+### [Rolling Release](https://github.com/lhajoosten/rolling-release)
+A GitHub Actions release bot that maintains a release pull request, changelog, and package versions.
+
+### [pullfrog-ado](https://github.com/lhajoosten/pullfrog-ado)
+A repository for Pullfrog, an AI coding agent workflow for code reviews and other repository automation.
 
 ## Engineering Interests
 
