@@ -38,17 +38,14 @@ A self-hosted game streaming platform for Windows, currently in development with
 ### [lint-gate](https://github.com/lhajoosten/lint-gate)
 A CLI and GitHub Action for checking code complexity and other source quality rules.
 
-### [trailwork](https://github.com/lhajoosten/trailwork)
-Open-source engineering automation connecting runtime evidence to investigations, work items, and pull requests.
-
 ### [Upkeep Bot](https://github.com/lhajoosten/upkeep-bot)
 A dependency maintenance tool that inventories Python and npm dependencies, plans updates, and can prepare draft pull requests.
 
 ### [Rolling Release](https://github.com/lhajoosten/rolling-release)
 A GitHub Actions release bot that maintains a release pull request, changelog, and package versions.
 
-### [pullfrog-ado](https://github.com/lhajoosten/pullfrog-ado)
-A repository for Pullfrog, an AI coding agent workflow for code reviews and other repository automation.
+### [product-tree](https://github.com/lhajoosten/product-tree)
+Open-source engineering project-management platform for a minimalistic and scoped work environment tracking project progress.
 
 ## Engineering Interests
 
