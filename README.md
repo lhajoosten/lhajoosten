@@ -30,23 +30,6 @@ I enjoy solving complex engineering problems, improving developer experience, an
 
 Previously worked with **C#, .NET, Angular, and Microsoft SQL Server**.
 
-## Projects
-
-### [Stream I/O](https://github.com/lhajoosten/stream-io)
-A self-hosted game streaming platform for Windows, currently in development with browser and native connection prototypes.
-
-### [lint-gate](https://github.com/lhajoosten/lint-gate)
-A CLI and GitHub Action for checking code complexity and other source quality rules.
-
-### [Upkeep Bot](https://github.com/lhajoosten/upkeep-bot)
-A dependency maintenance tool that inventories Python and npm dependencies, plans updates, and can prepare draft pull requests.
-
-### [Rolling Release](https://github.com/lhajoosten/rolling-release)
-A GitHub Actions release bot that maintains a release pull request, changelog, and package versions.
-
-### [product-tree](https://github.com/lhajoosten/product-tree)
-Open-source engineering project-management platform for a minimalistic and scoped work environment tracking project progress.
-
 ## Engineering Interests
 
 I'm particularly interested in the intersection of **AI engineering and traditional software engineering**: building systems that combine the flexibility of language models with the predictability, testability, and reliability expected from production software.
